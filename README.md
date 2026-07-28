@@ -6,7 +6,8 @@ Designed for real production workflows.
 
 | BEFORE                   | AFTER                    |
 | ------------------------ | ------------------------ |
-| Open Links panel         | Run Batch Image Relinker |
+| Open document            | Run Batch Image Relinker |
+| Open Links panel         |                          |
 | Find first missing image |                          |
 | Browse folders           |                          |
 | Relink                   |                          |
