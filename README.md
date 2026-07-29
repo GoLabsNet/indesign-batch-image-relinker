@@ -4,7 +4,7 @@
 
 When your Adobe InDesign project contains hundreds or thousands of missing image links, recovering them manually can take hours.
 
-Batch Image Relinker automatically restores broken links across complex production projects, including nested folders, multiple documents and renamed file extensions.
+Batch Image Relinker automatically scans asset folders, nested subfolders and multiple Adobe InDesign documents to recover missing links that Adobe InDesign cannot recover automatically, including renamed file extensions.
 
 Designed for real production workflows.
 
